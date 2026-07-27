@@ -1,21 +1,17 @@
 #include <stdio.h>
-void minmax(int a[], int len, int* max, int* min);
-int main(void) {
-	int a[] = { 1,2,3,4,5,6,7,8,9,12,13,14,16,17,21,23,55 };
-	int min, max;
-	minmax(a, sizeof(a) / sizeof(a[0]), &min, &max);
-	printf("min=%d,max=%d\n", min, max);
-	return 0;
-}
-void minmax(int a[], int len, int* min, int* max) {
-	int i;
-	*min = *max = a[0];
-	for (i = 1; i < len; i++) {
-		if (a[i] < *min) {
-			*min = a[i];
 
-		}if (a[i] > *max) {
-			*max = a[i];
-		}
-	}
+int main(void) {
+	char ac[] = { 0,1,2,3,4,5,6,7,8,9, };
+	char* p = ac;
+	printf("p =%p\n", p);
+	printf("p+1=%p\n", p + 1);
+	int ai[] = { 0,1,2,3,4,5,6,7,8,9 };
+	int* q = ai;
+	printf("q =%p\n", q);
+	printf("q+1=%p\n", q + 1);
+	double aj[] = { 0,1,2,3,4,5,6,7,8,9 };
+	double* r = aj;
+	printf("r =%p\n", r);
+	printf("r+1=%p\n", r + 1);
+	return 0;
 }
