@@ -1,5 +1,5 @@
 #include <stdio.h>
-enum color { red, yellow, green };
+enum color { red, yellow, green,blue };
 void f(enum color c);
 int main(void)
 {
