@@ -1,14 +1,15 @@
 #include <stdio.h>
-enum color { red, yellow, green };
-void f(enum color c);
-int main(void)
+int main(int argc, char const *argv[])
 {
-	enum color t = red;
-	scanf_s("%d", &t);
-	f(t);
+	struct date {
+		int month;
+		int day;
+		int year;
+	};
+	struct date today;
+	today.month = 07;
+	today.day = 31;
+	today.year = 2026;
+	printf("Today's date is %i-%i-%i.\n", today.year, today.month, today.day);
 	return 0;
-
-}
-void f(enum color c) {
-	printf("%d\n", c);
 }
