@@ -1,15 +1,14 @@
 #include <stdio.h>
-#include <string.h>
-size_t mylen(const char* s)
+enum color { red, yellow, green };
+void f(enum color c);
+int main(void)
 {
-	int idx = 0;
-	while (s[idx] != '\0') {
-		idx++;
-	}return idx;
-}
-int main(int argc, char const *argv[]) {
-	char line[] = "Hello";
-	printf("strlen=%zu\n", mylen(line));
-	printf("sizeof=%zu\n", sizeof(line));
+	enum color t = red;
+	scanf_s("%d", &t);
+	f(t);
 	return 0;
+
+}
+void f(enum color c) {
+	printf("%d\n", c);
 }
