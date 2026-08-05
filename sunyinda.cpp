@@ -1,15 +1,15 @@
 #include <stdio.h>
+typedef union {
+	int i;
+	char ch[sizeof(int)];
+}CHI;
 int main(int argc, char const *argv[])
 {
-	struct date {
-		int month;
-		int day;
-		int year;
-	};
-	struct date today;
-	today.month = 07;
-	today.day = 31;
-	today.year = 2026;
-	printf("Today's date is %i-%i-%i.\n", today.year, today.month, today.day);
+	CHI chi;
+	int i;
+	chi.i = 1234;
+	for (i = 0; i < sizeof(int); i++) {
+		printf("%02hhx", chi.ch[i]);
+	}printf("\n");
 	return 0;
 }
